@@ -13,7 +13,7 @@
   <ItemGroup>
     <InternalsVisibleTo Include="Byd.Tray.Tests" />
     <PackageReference Include="Avalonia.Desktop" Version="12.1.6" />
-    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.0" />
     <PackageReference Include="Mapsui.Avalonia12" Version="5.1.0" />
     <PackageReference Include="Tmds.DBus.Protocol" Version="0.95.2" />
     <PackageReference Include="Tmds.DBus.Generator" Version="0.95.2" PrivateAssets="all" />
